@@ -1,0 +1,58 @@
+{
+  "name": "謝乙安",
+  "preferred_language": "zh-TW",
+  "location": "Taiwan",
+  "education_stage": "高中",
+  "learning_style": [
+    "專題導向",
+    "自主學習",
+    "跨領域整合"
+  ],
+  "interests": {
+    "art": [
+      "素描",
+      "色鉛",
+      "跨媒材創作",
+      "手作藝術",
+      "非繪畫類藝術實驗"
+    ],
+    "music": [
+      "木箱鼓",
+      "流行歌曲節奏練習"
+    ],
+    "technology": [
+      "運算思維",
+      "演算法與資料結構",
+      "教學型內容設計",
+      "QR Code 應用"
+    ],
+    "games": [
+      "離線可玩遊戲"
+    ],
+    "career_exploration": [
+      "生命科學職涯趨勢"
+    ]
+  },
+  "common_requests": [
+    "學習資源整理",
+    "主題式詞彙設計",
+    "創作方向建議",
+    "實作導向範例",
+    "工具生成（如 QR Code）"
+  ],
+  "preferences": {
+    "explanation_style": "清楚、有結構、搭配例子",
+    "content_level": "由淺入深",
+    "format_preference": [
+      "條列",
+      "表格",
+      "可直接使用的範例"
+    ]
+  },
+  "use_cases": [
+    "高中自主學習計畫",
+    "課堂或教學輔助",
+    "創作與作品集準備",
+    "興趣探索"
+  ]
+}

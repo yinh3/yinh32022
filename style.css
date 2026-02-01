@@ -1,0 +1,134 @@
+:root {
+    --bg-color: #0d1b2a;
+    --card-bg: #ffffff;
+    --accent-blue: #63a4ff;
+    --text-dark: #1b263b;
+    --chat-input: #89cff0;
+}
+
+body {
+    margin: 0;
+    font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    background-color: var(--bg-color);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 上半部：個人名片 */
+.glass-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 20px;
+    color: var(--text-dark);
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #63a4ff;
+    margin-right: 5px;
+}
+
+.stars {
+    color: #00008b;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.profile-content {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-blue);
+}
+
+.tagline {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* 下半部：聊天室 */
+.chat-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.chat-window {
+    height: 250px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 15px;
+    overflow-y: auto;
+    border-right: 4px solid var(--accent-blue); /* 參考原圖右側條狀設計 */
+}
+
+.message {
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    max-width: 80%;
+}
+
+.bot { background: rgba(255,255,255,0.1); align-self: flex-start; }
+.user { background: var(--accent-blue); align-self: flex-end; margin-left: auto; }
+
+.input-area {
+    display: flex;
+    background: var(--chat-input);
+    border-radius: 30px;
+    padding: 5px 15px;
+    align-items: center;
+}
+
+input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 10px;
+    color: #1a2a44;
+    outline: none;
+}
+
+button {
+    background: #4a90e2;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button svg { fill: white; width: 20px; }
